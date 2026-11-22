@@ -26,12 +26,12 @@ Daftar ini diperbarui otomatis setiap hari dari repositori publik yang paling ba
 <!-- PROJECTS:START -->
 | Proyek | Deskripsi | Bahasa | Bintang |
 | --- | --- | --- | ---: |
+| [FastQ](https://github.com/rnpproject/FastQ) | FastQ POS: aplikasi kasir offline-first untuk toko, dengan sinkronisasi PostgreSQL, manajemen produk dan stok, shift dan kas, absensi, laporan, serta dukungan web dan Android. | JavaScript | 0 |
 | [imphnen-card](https://github.com/rnpproject/imphnen-card) | - | TypeScript | 0 |
 | [relay-web-control](https://github.com/rnpproject/relay-web-control) | for control my IOT | HTML | 0 |
 | [profile](https://github.com/rnpproject/profile) | web profile | HTML | 1 |
 | [open-vpn-web](https://github.com/rnpproject/open-vpn-web) | Portal publik untuk membuat akun VPN lewat API server. | TypeScript | 1 |
 | [open-vpn-server](https://github.com/rnpproject/open-vpn-server) | Server VPN untuk mengelola akun OpenVPN, SSH, dan Xray melalui CLI, menu interaktif, atau REST API. Dilengkapi registry SQLite, pengaturan masa aktif, dan pembatasan sesi. | Shell | 1 |
-| [banner-makker](https://github.com/rnpproject/banner-makker) | Banner maker for my project | HTML | 1 |
 <!-- PROJECTS:END -->
 
 ## Statistik

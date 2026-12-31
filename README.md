@@ -26,12 +26,12 @@ Daftar ini diperbarui otomatis setiap hari dari repositori publik yang paling ba
 <!-- PROJECTS:START -->
 | Proyek | Deskripsi | Bahasa | Bintang |
 | --- | --- | --- | ---: |
+| [EraCellular](https://github.com/rnpproject/EraCellular) | Era Cellular \| PT Era Corp Digital | TypeScript | 0 |
 | [profile](https://github.com/rnpproject/profile) | web profile | HTML | 1 |
 | [FastQ](https://github.com/rnpproject/FastQ) | FastQ POS: aplikasi kasir offline-first untuk toko, dengan sinkronisasi PostgreSQL, manajemen produk dan stok, shift dan kas, absensi, laporan, serta dukungan web dan Android. | JavaScript | 0 |
 | [raport](https://github.com/rnpproject/raport) | Auto Creat Raport For Paud | TypeScript | 0 |
 | [imphnen-card](https://github.com/rnpproject/imphnen-card) | - | TypeScript | 0 |
 | [relay-web-control](https://github.com/rnpproject/relay-web-control) | for control my IOT | HTML | 0 |
-| [open-vpn-web](https://github.com/rnpproject/open-vpn-web) | Portal publik untuk membuat akun VPN lewat API server. | TypeScript | 1 |
 <!-- PROJECTS:END -->
 
 ## Statistik
